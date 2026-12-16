@@ -1,0 +1,181 @@
+# Technologies that stay in Latin script in RU/KZ resumes.
+# Used by: translate.py (protected from translation) and labeling_functions.py (TECH gazetteer).
+# One term per line, case-insensitive match on whole tokens. Extend freely; seed list, not exhaustive.
+# --- languages
+Python
+Java
+JavaScript
+TypeScript
+C
+C++
+C#
+Go
+Golang
+Rust
+Kotlin
+Swift
+PHP
+Ruby
+Scala
+R
+MATLAB
+SQL
+Bash
+Dart
+Objective-C
+Perl
+Lua
+Haskell
+Elixir
+1C
+# --- web / frameworks
+React
+React.js
+Redux
+Next.js
+Vue
+Vue.js
+Nuxt
+Angular
+Svelte
+Node.js
+Express
+NestJS
+Django
+Flask
+FastAPI
+Spring
+Spring Boot
+Hibernate
+Laravel
+Symfony
+Ruby on Rails
+ASP.NET
+.NET
+Blazor
+jQuery
+Bootstrap
+Tailwind
+HTML
+HTML5
+CSS
+CSS3
+SASS
+SCSS
+Webpack
+Vite
+GraphQL
+REST
+gRPC
+WebSocket
+Flutter
+React Native
+SwiftUI
+Jetpack Compose
+# --- data / ML
+pandas
+NumPy
+SciPy
+scikit-learn
+TensorFlow
+PyTorch
+Keras
+XGBoost
+LightGBM
+CatBoost
+Hugging Face
+Transformers
+spaCy
+NLTK
+OpenCV
+Matplotlib
+Seaborn
+Plotly
+Jupyter
+Spark
+PySpark
+Hadoop
+Airflow
+dbt
+Kafka
+Flink
+MLflow
+LangChain
+Power BI
+Tableau
+Looker
+Excel
+# --- databases
+PostgreSQL
+Postgres
+MySQL
+MariaDB
+SQLite
+Oracle
+MS SQL
+SQL Server
+MongoDB
+Redis
+Elasticsearch
+Cassandra
+ClickHouse
+Neo4j
+DynamoDB
+Firebase
+# --- devops / cloud
+Docker
+Kubernetes
+K8s
+Helm
+Terraform
+Ansible
+Jenkins
+GitLab CI
+GitHub Actions
+CI/CD
+Nginx
+Apache
+Linux
+Ubuntu
+Windows Server
+AWS
+Azure
+GCP
+Google Cloud
+Yandex Cloud
+Prometheus
+Grafana
+Zabbix
+ELK
+Kibana
+Git
+GitHub
+GitLab
+Bitbucket
+Jira
+Confluence
+Trello
+Figma
+Postman
+Swagger
+Selenium
+Cypress
+Playwright
+JUnit
+pytest
+Jest
+RabbitMQ
+Celery
+Microservices
+OOP
+SOLID
+Agile
+Scrum
+Kanban
+UML
+BPMN
+SAP
+Bitrix
+1C-Bitrix
+Unity
+Unreal Engine

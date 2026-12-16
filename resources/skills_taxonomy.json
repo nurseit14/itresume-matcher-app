@@ -1,0 +1,7186 @@
+[
+ {
+  "id": "python",
+  "name": "Python",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "py",
+    "python3",
+    "python 3",
+    "python3000",
+    "python prog",
+    "python2",
+    "python 3k",
+    "pyston"
+   ],
+   "ru": [
+    "питон",
+    "пайтон"
+   ],
+   "kz": [
+    "питон",
+    "пайтон"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+  "esco_label": "Python (computer programming)"
+ },
+ {
+  "id": "java",
+  "name": "Java",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "javax",
+    "java posse"
+   ],
+   "ru": [
+    "джава",
+    "ява"
+   ],
+   "kz": [
+    "джава"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+  "esco_label": "Java (computer programming)"
+ },
+ {
+  "id": "javascript",
+  "name": "JavaScript",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "js",
+    "ecmascript",
+    "es6",
+    "vanilla js",
+    "javascript 1.7",
+    "javascript 1.6",
+    "escript",
+    "live script",
+    "server-side javascript",
+    "mocha",
+    "client-side javascript",
+    "javascripts"
+   ],
+   "ru": [
+    "джаваскрипт"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/3cd569a2-4f88-4c1e-9995-8dce8c5e51a7",
+  "esco_label": "JavaScript"
+ },
+ {
+  "id": "typescript",
+  "name": "TypeScript",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "javascript"
+  ],
+  "aliases": {
+   "en": [
+    "ts"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+  "esco_label": "TypeScript"
+ },
+ {
+  "id": "c",
+  "name": "C",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "cpp",
+  "name": "C++",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "cpp",
+    "c plus plus"
+   ],
+   "ru": [
+    "си плюс плюс"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+  "esco_label": "C++"
+ },
+ {
+  "id": "csharp",
+  "name": "C#",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "csharp",
+    "c sharp"
+   ],
+   "ru": [
+    "си шарп"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+  "esco_label": "C#"
+ },
+ {
+  "id": "go",
+  "name": "Go",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "golang"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "rust",
+  "name": "Rust",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "kotlin",
+  "name": "Kotlin",
+  "type": "TECH",
+  "family": "mobile",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "swift",
+  "name": "Swift",
+  "type": "TECH",
+  "family": "mobile",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+  "esco_label": "Swift (computer programming)"
+ },
+ {
+  "id": "php",
+  "name": "PHP",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "php-fpm",
+    "phtml",
+    "elephpant",
+    "php 5.0",
+    "php5-fpm",
+    "php 4",
+    "php 6.0",
+    "php 5.1",
+    "php 5.2",
+    "php 5.3",
+    "php 5.4"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/4350c38d-0fe9-4ca7-bab9-40ed7f72b04f",
+  "esco_label": "PHP"
+ },
+ {
+  "id": "ruby",
+  "name": "Ruby",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "ruby lang",
+    "ruby-gnome2",
+    "ruby prog"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+  "esco_label": "Ruby (computer programming)"
+ },
+ {
+  "id": "scala",
+  "name": "Scala",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+  "esco_label": "Scala"
+ },
+ {
+  "id": "r",
+  "name": "R",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+  "esco_label": "R"
+ },
+ {
+  "id": "matlab",
+  "name": "MATLAB",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+  "esco_label": "MATLAB"
+ },
+ {
+  "id": "sql",
+  "name": "SQL",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "databases"
+  ],
+  "aliases": {
+   "en": [
+    "informix 4gl/sql",
+    "sequel",
+    "subquery"
+   ],
+   "ru": [
+    "скл"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+  "esco_label": "SQL"
+ },
+ {
+  "id": "bash",
+  "name": "Bash",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "dart",
+  "name": "Dart",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "objective_c",
+  "name": "Objective-C",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "smalltalk and c",
+    "objective-c 2.0",
+    "objective c++",
+    "obj-c",
+    "object-c"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+  "esco_label": "Objective-C"
+ },
+ {
+  "id": "perl",
+  "name": "Perl",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "ponie",
+    "perl camel",
+    "perl golf"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+  "esco_label": "Perl"
+ },
+ {
+  "id": "lua",
+  "name": "Lua",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "haskell",
+  "name": "Haskell",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+  "esco_label": "Haskell"
+ },
+ {
+  "id": "elixir",
+  "name": "Elixir",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "1c",
+  "name": "1C",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "1c:enterprise",
+    "1с"
+   ],
+   "ru": [
+    "1с",
+    "1с:предприятие",
+    "1с: предприятие",
+    "1с: предприятие 8",
+    "1с предприятие",
+    "платформа 1с"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "react",
+  "name": "React",
+  "type": "TECH",
+  "family": "js_frontend",
+  "implies": [
+   "javascript",
+   "frontend_development"
+  ],
+  "aliases": {
+   "en": [
+    "react.js",
+    "reactjs"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "redux",
+  "name": "Redux",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "react"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "next_js",
+  "name": "Next.js",
+  "type": "TECH",
+  "family": "js_frontend",
+  "implies": [
+   "react",
+   "javascript"
+  ],
+  "aliases": {
+   "en": [
+    "nextjs"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "vue",
+  "name": "Vue",
+  "type": "TECH",
+  "family": "js_frontend",
+  "implies": [
+   "javascript",
+   "frontend_development"
+  ],
+  "aliases": {
+   "en": [
+    "vue.js",
+    "vuejs",
+    "vue 3"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "nuxt",
+  "name": "Nuxt",
+  "type": "TECH",
+  "family": "js_frontend",
+  "implies": [
+   "vue",
+   "javascript"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "angular",
+  "name": "Angular",
+  "type": "TECH",
+  "family": "js_frontend",
+  "implies": [
+   "typescript",
+   "javascript",
+   "frontend_development"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "svelte",
+  "name": "Svelte",
+  "type": "TECH",
+  "family": "js_frontend",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "node_js",
+  "name": "Node.js",
+  "type": "TECH",
+  "family": "js_backend",
+  "implies": [
+   "javascript",
+   "backend_development"
+  ],
+  "aliases": {
+   "en": [
+    "nodejs",
+    "node"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "express",
+  "name": "Express",
+  "type": "TECH",
+  "family": "js_backend",
+  "implies": [
+   "node_js",
+   "javascript"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "nestjs",
+  "name": "NestJS",
+  "type": "TECH",
+  "family": "js_backend",
+  "implies": [
+   "node_js",
+   "typescript"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "django",
+  "name": "Django",
+  "type": "TECH",
+  "family": "python_web",
+  "implies": [
+   "python",
+   "backend_development"
+  ],
+  "aliases": {
+   "en": [
+    "django framework"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "flask",
+  "name": "Flask",
+  "type": "TECH",
+  "family": "python_web",
+  "implies": [
+   "python",
+   "backend_development"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "fastapi",
+  "name": "FastAPI",
+  "type": "TECH",
+  "family": "python_web",
+  "implies": [
+   "python",
+   "rest",
+   "backend_development"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "spring_framework",
+  "name": "Spring Framework",
+  "type": "TECH",
+  "family": "java_web",
+  "implies": [
+   "java"
+  ],
+  "aliases": {
+   "en": [
+    "spring",
+    "spring core",
+    "spring mvc"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "spring_boot",
+  "name": "Spring Boot",
+  "type": "TECH",
+  "family": "java_web",
+  "implies": [
+   "spring_framework",
+   "java",
+   "backend_development"
+  ],
+  "aliases": {
+   "en": [
+    "springboot"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "hibernate",
+  "name": "Hibernate",
+  "type": "TECH",
+  "family": "java_web",
+  "implies": [
+   "java",
+   "orm"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "laravel",
+  "name": "Laravel",
+  "type": "TECH",
+  "family": "php_web",
+  "implies": [
+   "php",
+   "backend_development"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "symfony",
+  "name": "Symfony",
+  "type": "TECH",
+  "family": "php_web",
+  "implies": [
+   "php"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ruby_on_rails",
+  "name": "Ruby on Rails",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "ruby",
+   "backend_development"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "aspdotnet",
+  "name": "ASP.NET",
+  "type": "TECH",
+  "family": "dotnet",
+  "implies": [
+   "csharp",
+   "dotnet",
+   "backend_development"
+  ],
+  "aliases": {
+   "en": [
+    "asp.net core",
+    "asp.net mvc",
+    "asp",
+    "asp.net 3.5",
+    "asp.net 2.0"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+  "esco_label": "ASP.NET"
+ },
+ {
+  "id": "dotnet",
+  "name": ".NET",
+  "type": "TECH",
+  "family": "dotnet",
+  "implies": [
+   "csharp"
+  ],
+  "aliases": {
+   "en": [
+    ".net core",
+    ".net framework",
+    "dotnet core"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "blazor",
+  "name": "Blazor",
+  "type": "TECH",
+  "family": "dotnet",
+  "implies": [
+   "csharp",
+   "dotnet"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "jquery",
+  "name": "jQuery",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "javascript"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "bootstrap",
+  "name": "Bootstrap",
+  "type": "TECH",
+  "family": "css",
+  "implies": [
+   "css",
+   "html"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "tailwind",
+  "name": "Tailwind",
+  "type": "TECH",
+  "family": "css",
+  "implies": [
+   "css"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "html",
+  "name": "HTML",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "html5"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "css",
+  "name": "CSS",
+  "type": "TECH",
+  "family": "css",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "css3",
+    "cascading style sheets"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+  "esco_label": "CSS"
+ },
+ {
+  "id": "sass",
+  "name": "SASS",
+  "type": "TECH",
+  "family": "css",
+  "implies": [
+   "css"
+  ],
+  "aliases": {
+   "en": [
+    "syntactically awesome stylesheets"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/1110c92f-3059-445a-9436-0f4200d365f5",
+  "esco_label": "Sass"
+ },
+ {
+  "id": "scss",
+  "name": "SCSS",
+  "type": "TECH",
+  "family": "css",
+  "implies": [
+   "css"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "webpack",
+  "name": "Webpack",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "vite",
+  "name": "Vite",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "graphql",
+  "name": "GraphQL",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "api"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "rest",
+  "name": "REST",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "api",
+   "http"
+  ],
+  "aliases": {
+   "en": [
+    "rest api",
+    "restful",
+    "restful api",
+    "rest apis"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "grpc",
+  "name": "gRPC",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "websocket",
+  "name": "WebSocket",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "flutter",
+  "name": "Flutter",
+  "type": "TECH",
+  "family": "mobile",
+  "implies": [
+   "dart",
+   "mobile_development"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "react_native",
+  "name": "React Native",
+  "type": "TECH",
+  "family": "mobile",
+  "implies": [
+   "react",
+   "javascript",
+   "mobile_development"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "swiftui",
+  "name": "SwiftUI",
+  "type": "TECH",
+  "family": "mobile",
+  "implies": [
+   "swift",
+   "mobile_development"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "jetpack_compose",
+  "name": "Jetpack Compose",
+  "type": "TECH",
+  "family": "mobile",
+  "implies": [
+   "kotlin",
+   "mobile_development"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pandas",
+  "name": "pandas",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "numpy",
+  "name": "NumPy",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "scipy",
+  "name": "SciPy",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "scikit_learn",
+  "name": "scikit-learn",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "python",
+   "machine_learning"
+  ],
+  "aliases": {
+   "en": [
+    "sklearn",
+    "scikit learn"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "tensorflow",
+  "name": "TensorFlow",
+  "type": "TECH",
+  "family": "dl_frameworks",
+  "implies": [
+   "python",
+   "deep_learning"
+  ],
+  "aliases": {
+   "en": [
+    "tf",
+    "tensorflow 2"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pytorch",
+  "name": "PyTorch",
+  "type": "TECH",
+  "family": "dl_frameworks",
+  "implies": [
+   "python",
+   "deep_learning"
+  ],
+  "aliases": {
+   "en": [
+    "torch"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "keras",
+  "name": "Keras",
+  "type": "TECH",
+  "family": "dl_frameworks",
+  "implies": [
+   "python",
+   "deep_learning"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "xgboost",
+  "name": "XGBoost",
+  "type": "TECH",
+  "family": "gbdt",
+  "implies": [
+   "gradient_boosting",
+   "machine_learning"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "lightgbm",
+  "name": "LightGBM",
+  "type": "TECH",
+  "family": "gbdt",
+  "implies": [
+   "gradient_boosting",
+   "machine_learning"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "catboost",
+  "name": "CatBoost",
+  "type": "TECH",
+  "family": "gbdt",
+  "implies": [
+   "gradient_boosting",
+   "machine_learning"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "hugging_face",
+  "name": "Hugging Face",
+  "type": "TECH",
+  "family": "nlp_libs",
+  "implies": [
+   "nlp",
+   "deep_learning"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "transformers",
+  "name": "Transformers",
+  "type": "TECH",
+  "family": "nlp_libs",
+  "implies": [
+   "nlp",
+   "deep_learning",
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "spacy",
+  "name": "spaCy",
+  "type": "TECH",
+  "family": "nlp_libs",
+  "implies": [
+   "nlp",
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "nltk",
+  "name": "NLTK",
+  "type": "TECH",
+  "family": "nlp_libs",
+  "implies": [
+   "nlp",
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "opencv",
+  "name": "OpenCV",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "computer_vision"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "matplotlib",
+  "name": "Matplotlib",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "seaborn",
+  "name": "Seaborn",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "plotly",
+  "name": "Plotly",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "jupyter",
+  "name": "Jupyter",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "spark",
+  "name": "Spark",
+  "type": "TECH",
+  "family": "big_data",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/af7ae54f-4649-4c16-87c7-59ba41d4d57f",
+  "esco_label": "SPARK"
+ },
+ {
+  "id": "pyspark",
+  "name": "PySpark",
+  "type": "TECH",
+  "family": "big_data",
+  "implies": [
+   "python",
+   "spark"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "hadoop",
+  "name": "Hadoop",
+  "type": "TECH",
+  "family": "big_data",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/e46291c7-52b9-4174-bd59-178884861038",
+  "esco_label": "Hadoop"
+ },
+ {
+  "id": "airflow",
+  "name": "Airflow",
+  "type": "TECH",
+  "family": "big_data",
+  "implies": [
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "dbt",
+  "name": "dbt",
+  "type": "TECH",
+  "family": "big_data",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "kafka",
+  "name": "Kafka",
+  "type": "TECH",
+  "family": "message_queues",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "apache kafka"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "flink",
+  "name": "Flink",
+  "type": "TECH",
+  "family": "big_data",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "mlflow",
+  "name": "MLflow",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "langchain",
+  "name": "LangChain",
+  "type": "TECH",
+  "family": "llm_frameworks",
+  "implies": [
+   "llm"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "power_bi",
+  "name": "Power BI",
+  "type": "TECH",
+  "family": "bi",
+  "implies": [
+   "data_visualization"
+  ],
+  "aliases": {
+   "en": [
+    "powerbi"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "tableau",
+  "name": "Tableau",
+  "type": "TECH",
+  "family": "bi",
+  "implies": [
+   "data_visualization"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "looker",
+  "name": "Looker",
+  "type": "TECH",
+  "family": "bi",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "excel",
+  "name": "Excel",
+  "type": "TECH",
+  "family": "bi",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "ms excel",
+    "microsoft excel"
+   ],
+   "ru": [
+    "эксель"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "postgresql",
+  "name": "PostgreSQL",
+  "type": "TECH",
+  "family": "relational_db",
+  "implies": [
+   "sql"
+  ],
+  "aliases": {
+   "en": [
+    "postgres",
+    "postgre",
+    "psql",
+    "pgsql"
+   ],
+   "ru": [
+    "постгрес"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/a8d07b5a-c1a1-42c6-9d53-db9c7a2ca996",
+  "esco_label": "PostgreSQL"
+ },
+ {
+  "id": "mysql",
+  "name": "MySQL",
+  "type": "TECH",
+  "family": "relational_db",
+  "implies": [
+   "sql"
+  ],
+  "aliases": {
+   "en": [
+    "mysql embedded (oem/isv)",
+    "mysql enterprise edition",
+    "mysql cluster cge",
+    "mysql standard edition",
+    "mysql classic edition"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/4da171e5-779c-4983-a76f-91c16751e99f",
+  "esco_label": "MySQL"
+ },
+ {
+  "id": "mariadb",
+  "name": "MariaDB",
+  "type": "TECH",
+  "family": "relational_db",
+  "implies": [
+   "sql"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "sqlite",
+  "name": "SQLite",
+  "type": "TECH",
+  "family": "relational_db",
+  "implies": [
+   "sql"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "oracle",
+  "name": "Oracle",
+  "type": "TECH",
+  "family": "relational_db",
+  "implies": [
+   "sql"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ms_sql",
+  "name": "MS SQL",
+  "type": "TECH",
+  "family": "relational_db",
+  "implies": [
+   "sql"
+  ],
+  "aliases": {
+   "en": [
+    "sql server",
+    "mssql",
+    "microsoft sql server",
+    "t-sql",
+    "tsql",
+    "sql server enterprise edition",
+    "microsoft sql server compact",
+    "sql server workgroup edition",
+    "sql server 2005",
+    "sql server 2014",
+    "sql server standard edition",
+    "sql server 2012",
+    "sql server web edition",
+    "azure sql database",
+    "sql server 2008",
+    "sql server express edition",
+    "sql server developer edition",
+    "ms sql server"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+  "esco_label": "SQL Server"
+ },
+ {
+  "id": "mongodb",
+  "name": "MongoDB",
+  "type": "TECH",
+  "family": "document_db",
+  "implies": [
+   "nosql"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "redis",
+  "name": "Redis",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "nosql"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "elasticsearch",
+  "name": "Elasticsearch",
+  "type": "TECH",
+  "family": "search_engines",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "cassandra",
+  "name": "Cassandra",
+  "type": "TECH",
+  "family": "document_db",
+  "implies": [
+   "nosql"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "clickhouse",
+  "name": "ClickHouse",
+  "type": "TECH",
+  "family": "relational_db",
+  "implies": [
+   "sql"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "neo4j",
+  "name": "Neo4j",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "knowledge_graphs"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "dynamodb",
+  "name": "DynamoDB",
+  "type": "TECH",
+  "family": "document_db",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "firebase",
+  "name": "Firebase",
+  "type": "TECH",
+  "family": "document_db",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "docker",
+  "name": "Docker",
+  "type": "TECH",
+  "family": "containers",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "docker compose",
+    "docker-compose"
+   ],
+   "ru": [
+    "докер"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "kubernetes",
+  "name": "Kubernetes",
+  "type": "TECH",
+  "family": "containers",
+  "implies": [
+   "docker"
+  ],
+  "aliases": {
+   "en": [
+    "k8s",
+    "kube"
+   ],
+   "ru": [
+    "кубернетес"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "helm",
+  "name": "Helm",
+  "type": "TECH",
+  "family": "containers",
+  "implies": [
+   "kubernetes"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "terraform",
+  "name": "Terraform",
+  "type": "TECH",
+  "family": "iac",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ansible",
+  "name": "Ansible",
+  "type": "TECH",
+  "family": "iac",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/6f8a40d6-f9ce-43ec-a72f-d4213a53f3ed",
+  "esco_label": "Ansible"
+ },
+ {
+  "id": "jenkins",
+  "name": "Jenkins",
+  "type": "TECH",
+  "family": "ci_cd",
+  "implies": [
+   "ci_cd"
+  ],
+  "aliases": {
+   "en": [
+    "jenkins ci",
+    "jenkins continuous integration server"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/f47a1998-0beb-43be-9f46-380aa4d183da",
+  "esco_label": "Jenkins (tools for software configuration management)"
+ },
+ {
+  "id": "gitlab_ci",
+  "name": "GitLab CI",
+  "type": "TECH",
+  "family": "ci_cd",
+  "implies": [
+   "ci_cd",
+   "git"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "github_actions",
+  "name": "GitHub Actions",
+  "type": "TECH",
+  "family": "ci_cd",
+  "implies": [
+   "ci_cd",
+   "git"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ci_cd",
+  "name": "CI/CD",
+  "type": "TECH",
+  "family": "ci_cd",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "ci cd",
+    "cicd",
+    "continuous integration",
+    "continuous delivery",
+    "continuous deployment"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "nginx",
+  "name": "Nginx",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "apache",
+  "name": "Apache",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "apache http server",
+    "apache2",
+    "httpd"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "linux",
+  "name": "Linux",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "линукс"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ubuntu",
+  "name": "Ubuntu",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "windows_server",
+  "name": "Windows Server",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "windows",
+   "windows_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "aws",
+  "name": "AWS",
+  "type": "TECH",
+  "family": "cloud",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "amazon web services"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "azure",
+  "name": "Azure",
+  "type": "TECH",
+  "family": "cloud",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "microsoft azure"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "gcp",
+  "name": "GCP",
+  "type": "TECH",
+  "family": "cloud",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "google cloud",
+    "google cloud platform"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "yandex_cloud",
+  "name": "Yandex Cloud",
+  "type": "TECH",
+  "family": "cloud",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "prometheus",
+  "name": "Prometheus",
+  "type": "TECH",
+  "family": "monitoring",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "grafana",
+  "name": "Grafana",
+  "type": "TECH",
+  "family": "monitoring",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "zabbix",
+  "name": "Zabbix",
+  "type": "TECH",
+  "family": "monitoring",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "elk",
+  "name": "ELK",
+  "type": "TECH",
+  "family": "monitoring",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "kibana",
+  "name": "Kibana",
+  "type": "TECH",
+  "family": "monitoring",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "git",
+  "name": "Git",
+  "type": "TECH",
+  "family": "vcs",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "гит"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "type": "TECH",
+  "family": "vcs",
+  "implies": [
+   "git"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "gitlab",
+  "name": "GitLab",
+  "type": "TECH",
+  "family": "vcs",
+  "implies": [
+   "git"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "bitbucket",
+  "name": "Bitbucket",
+  "type": "TECH",
+  "family": "vcs",
+  "implies": [
+   "git"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "jira",
+  "name": "Jira",
+  "type": "TECH",
+  "family": "trackers",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "atlassian jira"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "confluence",
+  "name": "Confluence",
+  "type": "TECH",
+  "family": "trackers",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "atlassian confluence"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "trello",
+  "name": "Trello",
+  "type": "TECH",
+  "family": "trackers",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "postman",
+  "name": "Postman",
+  "type": "TECH",
+  "family": "test_tools",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "swagger",
+  "name": "Swagger",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "selenium",
+  "name": "Selenium",
+  "type": "TECH",
+  "family": "test_tools",
+  "implies": [
+   "test_automation"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "cypress",
+  "name": "Cypress",
+  "type": "TECH",
+  "family": "test_tools",
+  "implies": [
+   "test_automation",
+   "javascript"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "playwright",
+  "name": "Playwright",
+  "type": "TECH",
+  "family": "test_tools",
+  "implies": [
+   "test_automation"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "junit",
+  "name": "JUnit",
+  "type": "TECH",
+  "family": "test_tools",
+  "implies": [
+   "java"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pytest",
+  "name": "pytest",
+  "type": "TECH",
+  "family": "test_tools",
+  "implies": [
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "jest",
+  "name": "Jest",
+  "type": "TECH",
+  "family": "test_tools",
+  "implies": [
+   "javascript"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "rabbitmq",
+  "name": "RabbitMQ",
+  "type": "TECH",
+  "family": "message_queues",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "celery",
+  "name": "Celery",
+  "type": "TECH",
+  "family": "message_queues",
+  "implies": [
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "microservices",
+  "name": "Microservices",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "microservice",
+    "microservice architecture"
+   ],
+   "ru": [
+    "микросервисы",
+    "микросервисная архитектура"
+   ],
+   "kz": [
+    "микросервистер"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "oop",
+  "name": "OOP",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "object-oriented programming",
+    "object oriented programming",
+    "object-oriented design"
+   ],
+   "ru": [
+    "ооп",
+    "объектно-ориентированное программирование",
+    "объектно-ориентированное проектирование",
+    "объектно-ориентированного проектирования",
+    "объектно-ориентированного программирования"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "solid",
+  "name": "SOLID",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "agile",
+  "name": "Agile",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "scrum",
+  "name": "Scrum",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "kanban",
+  "name": "Kanban",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "uml",
+  "name": "UML",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "bpmn",
+  "name": "BPMN",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "sap",
+  "name": "SAP",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "bitrix",
+  "name": "Bitrix",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "1c-bitrix"
+   ],
+   "ru": [
+    "1с-битрикс",
+    "1с: битрикс",
+    "битрикс"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "unity",
+  "name": "Unity",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "unity3d",
+    "unity 4",
+    "unity 5"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/d1a86399-24d8-415f-98b9-e8cbb6b04a26",
+  "esco_label": "Unity (digital game creation systems)"
+ },
+ {
+  "id": "unreal_engine",
+  "name": "Unreal Engine",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "unreal engine 1",
+    "unreal engine 2",
+    "unreal engine 3",
+    "unreal engine 4"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/b04c4965-4fd7-4dfa-a8d4-0cec5c5f5d0c",
+  "esco_label": "Unreal Engine"
+ },
+ {
+  "id": "windows",
+  "name": "Windows",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "ms windows",
+    "windows 7",
+    "windows 10",
+    "windows 11",
+    "windows xp"
+   ],
+   "ru": [
+    "виндовс"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "active_directory",
+  "name": "Active Directory",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "windows",
+   "windows_administration"
+  ],
+  "aliases": {
+   "en": [
+    "ad ds",
+    "microsoft active directory",
+    "ad"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "tcp_ip",
+  "name": "TCP/IP",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "tcp-ip",
+    "tcp ip",
+    "tcp"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "dns",
+  "name": "DNS",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "настройка dns"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "dhcp",
+  "name": "DHCP",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "vpn",
+  "name": "VPN",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "openvpn"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "vlan",
+  "name": "VLAN",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "http",
+  "name": "HTTP",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "https"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "voip",
+  "name": "VoIP",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "ip-телефония"
+   ],
+   "ru": [
+    "ip телефония",
+    "ip-телефония"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "asterisk",
+  "name": "Asterisk",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "voip"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "mikrotik",
+  "name": "MikroTik",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [
+    "mikrotik routeros"
+   ],
+   "ru": [
+    "микротик"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "cisco",
+  "name": "Cisco",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "cisco ios",
+    "network magic",
+    "cisco 7600",
+    "cisco systems"
+   ],
+   "ru": [
+    "циско"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/709ef32a-7435-48e2-8fa2-16e389ecab8a",
+  "esco_label": "Cisco"
+ },
+ {
+  "id": "ccna",
+  "name": "CCNA",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "cisco",
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ccnp",
+  "name": "CCNP",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "cisco",
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "vmware",
+  "name": "VMware",
+  "type": "TECH",
+  "family": "virtualization",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "vmware vsphere",
+    "vsphere",
+    "esxi"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "hyper_v",
+  "name": "Hyper-V",
+  "type": "TECH",
+  "family": "virtualization",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "hyperv"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "proxmox",
+  "name": "Proxmox",
+  "type": "TECH",
+  "family": "virtualization",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "centos",
+  "name": "CentOS",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "unix",
+  "name": "Unix",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ms_office",
+  "name": "MS Office",
+  "type": "TECH",
+  "family": "office",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "microsoft office",
+    "office 365",
+    "microsoft 365"
+   ],
+   "ru": [
+    "офисные программы",
+    "пакет ms office"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "word",
+  "name": "Word",
+  "type": "TECH",
+  "family": "office",
+  "implies": [
+   "ms_office"
+  ],
+  "aliases": {
+   "en": [
+    "ms word",
+    "microsoft word"
+   ],
+   "ru": [
+    "ворд"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "powerpoint",
+  "name": "PowerPoint",
+  "type": "TECH",
+  "family": "office",
+  "implies": [
+   "ms_office"
+  ],
+  "aliases": {
+   "en": [
+    "ms powerpoint"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "outlook",
+  "name": "Outlook",
+  "type": "TECH",
+  "family": "office",
+  "implies": [
+   "ms_office"
+  ],
+  "aliases": {
+   "en": [
+    "ms outlook"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ms_access",
+  "name": "MS Access",
+  "type": "TECH",
+  "family": "office",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "microsoft access"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "visio",
+  "name": "Visio",
+  "type": "TECH",
+  "family": "office",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "ms visio"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ms_project",
+  "name": "MS Project",
+  "type": "TECH",
+  "family": "office",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "json",
+  "name": "JSON",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "xml",
+  "name": "XML",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "xsd",
+    "xslt"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "soap",
+  "name": "SOAP",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "api"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ajax",
+  "name": "Ajax",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "asynchronous javascript and xml"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/b4dc6e4f-dc7d-445f-8ce2-d7b9d225e282",
+  "esco_label": "AJAX"
+ },
+ {
+  "id": "mvc",
+  "name": "MVC",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "api",
+  "name": "API",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "json api",
+    "api integration",
+    "apis"
+   ],
+   "ru": [
+    "интеграция по api",
+    "разработка api"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "nosql",
+  "name": "NoSQL",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "databases"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+  "esco_label": "NoSQL"
+ },
+ {
+  "id": "android",
+  "name": "Android",
+  "type": "TECH",
+  "family": "mobile_os",
+  "implies": [
+   "mobile_development"
+  ],
+  "aliases": {
+   "en": [
+    "android sdk"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/d8829a1d-dbde-435b-b921-29d6462f35c9",
+  "esco_label": "Android (mobile operating systems)"
+ },
+ {
+  "id": "ios",
+  "name": "iOS",
+  "type": "TECH",
+  "family": "mobile_os",
+  "implies": [
+   "mobile_development"
+  ],
+  "aliases": {
+   "en": [
+    "ios sdk",
+    "iphone os",
+    "ipod touch os",
+    "mac os x",
+    "ipad os",
+    "appleios",
+    "os x iphone",
+    "apple ios"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/ce26e71f-2d47-474e-89b6-7920931ac4fc",
+  "esco_label": "iOS"
+ },
+ {
+  "id": "wordpress",
+  "name": "WordPress",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "wp"
+   ],
+   "ru": [
+    "вордпресс"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/6d289e8b-2cc1-4eda-ab1f-ad1090ef98f0",
+  "esco_label": "WordPress"
+ },
+ {
+  "id": "yii",
+  "name": "Yii",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "php"
+  ],
+  "aliases": {
+   "en": [
+    "yii2"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "entity_framework",
+  "name": "Entity Framework",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "dotnet",
+   "orm"
+  ],
+  "aliases": {
+   "en": [
+    "ef core",
+    "ef"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "photoshop",
+  "name": "Photoshop",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "adobe photoshop",
+    "adobe photoshop cc",
+    "adobe photoshop cs5",
+    "adobe photoshop cs6",
+    "adobe photoshop elements",
+    "adobe photoshop cs3",
+    "adobe photoshop cs4"
+   ],
+   "ru": [
+    "фотошоп"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/14ced458-5f4b-495f-bd3d-9c240614bda0",
+  "esco_label": "Adobe Photoshop"
+ },
+ {
+  "id": "autocad",
+  "name": "AutoCAD",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "автокад"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "google_analytics",
+  "name": "Google Analytics",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "miro",
+  "name": "Miro",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "amocrm",
+  "name": "amoCRM",
+  "type": "TECH",
+  "family": "crm",
+  "implies": [
+   "crm"
+  ],
+  "aliases": {
+   "en": [
+    "amo crm"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "bitrix24",
+  "name": "Bitrix24",
+  "type": "TECH",
+  "family": "crm",
+  "implies": [
+   "crm"
+  ],
+  "aliases": {
+   "en": [
+    "битрикс24",
+    "битрикс 24"
+   ],
+   "ru": [
+    "битрикс24"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "crm",
+  "name": "CRM",
+  "type": "TECH",
+  "family": "crm",
+  "implies": [],
+  "aliases": {
+   "en": [
+    "crm system",
+    "crm systems"
+   ],
+   "ru": [
+    "crm-системы",
+    "crm системы",
+    "работа с crm"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "django_rest_framework",
+  "name": "Django REST Framework",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "django",
+   "rest"
+  ],
+  "aliases": {
+   "en": [
+    "drf",
+    "django rest"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "langgraph",
+  "name": "LangGraph",
+  "type": "TECH",
+  "family": "llm_frameworks",
+  "implies": [
+   "langchain",
+   "ai_agents",
+   "llm"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "crewai",
+  "name": "CrewAI",
+  "type": "TECH",
+  "family": "llm_frameworks",
+  "implies": [
+   "ai_agents",
+   "llm"
+  ],
+  "aliases": {
+   "en": [
+    "crew ai"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "llamaindex",
+  "name": "LlamaIndex",
+  "type": "TECH",
+  "family": "llm_frameworks",
+  "implies": [
+   "rag",
+   "llm"
+  ],
+  "aliases": {
+   "en": [
+    "llama index",
+    "llama-index"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "chromadb",
+  "name": "ChromaDB",
+  "type": "TECH",
+  "family": "vector_db",
+  "implies": [
+   "vector_databases"
+  ],
+  "aliases": {
+   "en": [
+    "chroma"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "faiss",
+  "name": "FAISS",
+  "type": "TECH",
+  "family": "vector_db",
+  "implies": [
+   "vector_databases"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "qdrant",
+  "name": "Qdrant",
+  "type": "TECH",
+  "family": "vector_db",
+  "implies": [
+   "vector_databases"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pinecone",
+  "name": "Pinecone",
+  "type": "TECH",
+  "family": "vector_db",
+  "implies": [
+   "vector_databases"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "weaviate",
+  "name": "Weaviate",
+  "type": "TECH",
+  "family": "vector_db",
+  "implies": [
+   "vector_databases"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "milvus",
+  "name": "Milvus",
+  "type": "TECH",
+  "family": "vector_db",
+  "implies": [
+   "vector_databases"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pgvector",
+  "name": "pgvector",
+  "type": "TECH",
+  "family": "vector_db",
+  "implies": [
+   "vector_databases",
+   "postgresql"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "cypher",
+  "name": "Cypher",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "neo4j"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "peft",
+  "name": "PEFT",
+  "type": "TECH",
+  "family": "finetune_tools",
+  "implies": [
+   "fine_tuning"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "lora",
+  "name": "LoRA",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "fine_tuning"
+  ],
+  "aliases": {
+   "en": [
+    "qlora"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "vllm",
+  "name": "vLLM",
+  "type": "TECH",
+  "family": "llm_serving",
+  "implies": [
+   "llm"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ollama",
+  "name": "Ollama",
+  "type": "TECH",
+  "family": "llm_serving",
+  "implies": [
+   "llm"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "openai_api",
+  "name": "OpenAI API",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "llm",
+   "api"
+  ],
+  "aliases": {
+   "en": [
+    "openai",
+    "chatgpt api",
+    "gpt api",
+    "gpt",
+    "chatgpt",
+    "gpt-4",
+    "gpt-4o"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "sentence_transformers",
+  "name": "Sentence Transformers",
+  "type": "TECH",
+  "family": "nlp_libs",
+  "implies": [
+   "embeddings",
+   "nlp",
+   "python"
+  ],
+  "aliases": {
+   "en": [
+    "sentence-transformers",
+    "sbert"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "bert",
+  "name": "BERT",
+  "type": "TECH",
+  "family": "nlp_libs",
+  "implies": [
+   "transformers",
+   "nlp"
+  ],
+  "aliases": {
+   "en": [
+    "roberta",
+    "xlm-r",
+    "xlm-roberta",
+    "distilbert"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "sqlalchemy",
+  "name": "SQLAlchemy",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "python",
+   "sql",
+   "orm"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "jwt",
+  "name": "JWT",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "json web token"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "oauth",
+  "name": "OAuth",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "oauth2",
+    "oauth 2.0"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "streamlit",
+  "name": "Streamlit",
+  "type": "TECH",
+  "family": "py_ui",
+  "implies": [
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "gradio",
+  "name": "Gradio",
+  "type": "TECH",
+  "family": "py_ui",
+  "implies": [
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pydantic",
+  "name": "Pydantic",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "python"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "qwen",
+  "name": "Qwen",
+  "type": "TECH",
+  "family": "open_llms",
+  "implies": [
+   "llm"
+  ],
+  "aliases": {
+   "en": [
+    "qwen2",
+    "qwen2.5",
+    "qwen3",
+    "qwen 2.5",
+    "qwen 3"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "mistral",
+  "name": "Mistral",
+  "type": "TECH",
+  "family": "open_llms",
+  "implies": [
+   "llm"
+  ],
+  "aliases": {
+   "en": [
+    "mistral ai",
+    "mixtral"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "llama",
+  "name": "Llama",
+  "type": "TECH",
+  "family": "open_llms",
+  "implies": [
+   "llm"
+  ],
+  "aliases": {
+   "en": [
+    "llama 2",
+    "llama 3",
+    "llama-3",
+    "meta llama",
+    "llama3"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "gemma",
+  "name": "Gemma",
+  "type": "TECH",
+  "family": "open_llms",
+  "implies": [
+   "llm"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "type": "TECH",
+  "family": "open_llms",
+  "implies": [
+   "llm"
+  ],
+  "aliases": {
+   "en": [
+    "deepseek-r1",
+    "deepseek-v3",
+    "deepseek r1"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "phi_3",
+  "name": "Phi-3",
+  "type": "TECH",
+  "family": "open_llms",
+  "implies": [
+   "llm"
+  ],
+  "aliases": {
+   "en": [
+    "phi-4",
+    "phi3"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "unsloth",
+  "name": "Unsloth",
+  "type": "TECH",
+  "family": "finetune_tools",
+  "implies": [
+   "fine_tuning"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "liger_kernel",
+  "name": "Liger Kernel",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "fine_tuning"
+  ],
+  "aliases": {
+   "en": [
+    "liger"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "trl",
+  "name": "TRL",
+  "type": "TECH",
+  "family": "finetune_tools",
+  "implies": [
+   "fine_tuning"
+  ],
+  "aliases": {
+   "en": [
+    "hugging face trl"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "railway",
+  "name": "Railway",
+  "type": "TECH",
+  "family": "paas",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "vercel",
+  "name": "Vercel",
+  "type": "TECH",
+  "family": "paas",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "heroku",
+  "name": "Heroku",
+  "type": "TECH",
+  "family": "paas",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "teamviewer",
+  "name": "TeamViewer",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "anydesk"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "tdd",
+  "name": "TDD",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "test-driven development"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "1c_development",
+  "name": "1C Development",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "1c"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "1с программирование",
+    "программирование 1с",
+    "разработка на 1с",
+    "создание конфигурации 1с",
+    "обновление конфигурации 1с",
+    "доработка конфигураций 1с",
+    "конфигурирование 1с",
+    "1с разработка"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "1c_accounting",
+  "name": "1C Accounting",
+  "type": "TECH",
+  "family": "1c_apps",
+  "implies": [
+   "1c"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "1с: бухгалтерия",
+    "1с бухгалтерия"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "1c_trade",
+  "name": "1C Trade",
+  "type": "TECH",
+  "family": "1c_apps",
+  "implies": [
+   "1c"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "1с: управление торговлей",
+    "1с: торговля и склад",
+    "1с: розница",
+    "1с: ут",
+    "1с управление торговлей"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "1c_payroll",
+  "name": "1C Payroll",
+  "type": "TECH",
+  "family": "1c_apps",
+  "implies": [
+   "1c"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "1с: зарплата и управление персоналом",
+    "1с: зарплата и кадры",
+    "1с: зуп",
+    "1с зуп"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "1c_erp",
+  "name": "1C ERP",
+  "type": "TECH",
+  "family": "1c_apps",
+  "implies": [
+   "1c"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "1с: erp",
+    "1с: комплексная автоматизация",
+    "1с: управление производственным предприятием",
+    "1с: управление предприятием",
+    "erp-системы на базе 1с",
+    "1с: упп",
+    "1с: ка"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "1c_document_management",
+  "name": "1C Document Management",
+  "type": "TECH",
+  "family": "1c_apps",
+  "implies": [
+   "1c"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "1с: документооборот"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/ea1bf5e5-e7f0-4d2c-a415-1c39c00512b1",
+  "esco_label": "document management"
+ },
+ {
+  "id": "machine_learning",
+  "name": "machine learning",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "ai"
+  ],
+  "aliases": {
+   "en": [
+    "ml"
+   ],
+   "ru": [
+    "машинное обучение",
+    "машинного обучения"
+   ],
+   "kz": [
+    "машиналық оқыту",
+    "машинаны оқыту",
+    "машиналық үйрену"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "deep_learning",
+  "name": "deep learning",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "machine_learning",
+   "ai"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "глубокое обучение"
+   ],
+   "kz": [
+    "терең оқыту"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "data_analysis",
+  "name": "data analysis",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "data analytics",
+    "eda"
+   ],
+   "ru": [
+    "анализ данных",
+    "анализа данных",
+    "исследовательский анализ данных",
+    "аналитические исследования"
+   ],
+   "kz": [
+    "деректерді талдау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "data_visualization",
+  "name": "data visualization",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "визуализация данных"
+   ],
+   "kz": [
+    "деректерді визуализациялау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "nlp",
+  "name": "natural language processing",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "ai"
+  ],
+  "aliases": {
+   "en": [
+    "nlp"
+   ],
+   "ru": [
+    "обработка естественного языка"
+   ],
+   "kz": [
+    "табиғи тілді өңдеу"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/fff0e2cd-d0bd-4b02-9daf-158b79d9688a",
+  "esco_label": "natural language processing"
+ },
+ {
+  "id": "computer_vision",
+  "name": "computer vision",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "ai"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "компьютерное зрение"
+   ],
+   "kz": [
+    "компьютерлік көру"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "statistics",
+  "name": "statistics",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "use of statistics in performance of work",
+    "stats",
+    "use of data",
+    "use of data in performance of work",
+    "statistical analysis",
+    "use of statistics"
+   ],
+   "ru": [
+    "статистика",
+    "математическая статистика"
+   ],
+   "kz": [
+    "статистика"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+  "esco_label": "statistics"
+ },
+ {
+  "id": "web_development",
+  "name": "web development",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "веб-разработка",
+    "веб-разработки",
+    "веб-программирование",
+    "web-программирование",
+    "web-разработка"
+   ],
+   "kz": [
+    "веб-әзірлеу",
+    "веб-сайт жасау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "backend_development",
+  "name": "backend development",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "back-end development",
+    "backend",
+    "back-end"
+   ],
+   "ru": [
+    "backend-разработка",
+    "бэкенд-разработка",
+    "серверная разработка",
+    "разработка серверной части"
+   ],
+   "kz": [
+    "бэкэнд әзірлеу",
+    "серверлік әзірлеу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "frontend_development",
+  "name": "frontend development",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "front-end development"
+   ],
+   "ru": [
+    "frontend-разработка",
+    "фронтенд-разработка",
+    "клиентская разработка",
+    "вёрстка",
+    "верстка",
+    "адаптивная верстка",
+    "кроссбраузерная верстка"
+   ],
+   "kz": [
+    "фронтэнд әзірлеу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "mobile_development",
+  "name": "mobile development",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "мобильная разработка"
+   ],
+   "kz": [
+    "мобильді әзірлеу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "software_testing",
+  "name": "software testing",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "testing",
+    "manual testing",
+    "qa",
+    "quality assurance"
+   ],
+   "ru": [
+    "тестирование",
+    "ручное тестирование",
+    "функциональное тестирование",
+    "интеграционное тестирование",
+    "регрессионное тестирование",
+    "тестирование пользовательского интерфейса",
+    "системное тестирование",
+    "проведение тестирований"
+   ],
+   "kz": [
+    "тестілеу",
+    "веб-сайттарды тестілеу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "test_automation",
+  "name": "test automation",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "automated testing"
+   ],
+   "ru": [
+    "автоматизированное тестирование",
+    "автотесты"
+   ],
+   "kz": [
+    "автоматты тестілеу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "system_administration",
+  "name": "system administration",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "системное администрирование"
+   ],
+   "kz": [
+    "жүйелік әкімшілендіру"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "information_security",
+  "name": "information security",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "cybersecurity",
+    "cyber security"
+   ],
+   "ru": [
+    "информационная безопасность",
+    "кибербезопасность",
+    "управление информационной безопасностью",
+    "внедрение систем информационной безопасности"
+   ],
+   "kz": [
+    "ақпараттық қауіпсіздік",
+    "киберқауіпсіздік"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "database_design",
+  "name": "database design",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "data modeling"
+   ],
+   "ru": [
+    "проектирование баз данных"
+   ],
+   "kz": [
+    "дерекқорларды жобалау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "system_design",
+  "name": "system design",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "software architecture"
+   ],
+   "ru": [
+    "проектирование систем",
+    "архитектура по"
+   ],
+   "kz": [
+    "жүйені жобалау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "algorithms",
+  "name": "algorithms",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "data structures",
+    "algorithms and data structures",
+    "formulae",
+    "formulas",
+    "algorithmic",
+    "algorithm"
+   ],
+   "ru": [
+    "алгоритмы",
+    "структуры данных"
+   ],
+   "kz": [
+    "алгоритмдер",
+    "деректер құрылымдары"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+  "esco_label": "algorithms"
+ },
+ {
+  "id": "etl",
+  "name": "etl",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "data pipelines",
+    "data engineering"
+   ],
+   "ru": [
+    "etl-процессы",
+    "дата-инжиниринг"
+   ],
+   "kz": [
+    "деректер инженериясы"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "cloud_computing",
+  "name": "cloud computing",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "cloud"
+   ],
+   "ru": [
+    "облачные технологии"
+   ],
+   "kz": [
+    "бұлттық технологиялар"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "project_management",
+  "name": "project management",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "agile project management",
+    "project lifecycle",
+    "project management activities",
+    "management of projects",
+    "fundamentals of programme management",
+    "managing of programmes",
+    "management of programmes",
+    "principles of programme management",
+    "managing of projects",
+    "fundamentals of project management",
+    "programme management activities",
+    "programme management",
+    "principles of project management"
+   ],
+   "ru": [
+    "управление проектами",
+    "проектный менеджмент",
+    "основы управления проектами",
+    "жизненный цикл проекта",
+    "управление интернет-проектами",
+    "проектная деятельность"
+   ],
+   "kz": [
+    "жобаларды басқару"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+  "esco_label": "project management"
+ },
+ {
+  "id": "business_analysis",
+  "name": "business analysis",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "requirements analysis",
+    "business analyses",
+    "analysis of businesses",
+    "company analysis",
+    "enterprise analysis"
+   ],
+   "ru": [
+    "бизнес-анализ",
+    "анализ требований"
+   ],
+   "kz": [
+    "бизнес-талдау"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/633a3637-2c6b-40ae-ac38-289eb2a62aa6",
+  "esco_label": "business analysis"
+ },
+ {
+  "id": "ui_ux_design",
+  "name": "ui/ux design",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "ux design",
+    "ui design",
+    "ux research",
+    "ux",
+    "ui",
+    "ui/ux"
+   ],
+   "ru": [
+    "ui/ux-дизайн"
+   ],
+   "kz": [
+    "ui/ux дизайн"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ai",
+  "name": "artificial intelligence",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "ai"
+   ],
+   "ru": [
+    "искусственный интеллект",
+    "ии"
+   ],
+   "kz": [
+    "жасанды интеллект",
+    "жи"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "teamwork",
+  "name": "teamwork",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "team player",
+    "collaboration"
+   ],
+   "ru": [
+    "работа в команде",
+    "командная работа",
+    "умение работать в коллективе",
+    "умение работать в команде"
+   ],
+   "kz": [
+    "командада жұмыс істеу",
+    "топта жұмыс істеу",
+    "командалық жұмыс"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "communication",
+  "name": "communication",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "communication skills",
+    "correspondence",
+    "interaction",
+    "communicating",
+    "conversation"
+   ],
+   "ru": [
+    "коммуникабельность",
+    "коммуникативные навыки",
+    "навыки межличностного общения",
+    "межличностное общение"
+   ],
+   "kz": [
+    "коммуникабельділік"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7",
+  "esco_label": "communication"
+ },
+ {
+  "id": "leadership",
+  "name": "leadership",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "mentoring"
+   ],
+   "ru": [
+    "лидерство",
+    "лидерские качества",
+    "наставничество",
+    "управление командой",
+    "руководство коллективом",
+    "управленческие навыки",
+    "организация работы сотрудников",
+    "управление персоналом",
+    "делегирование",
+    "мотивация персонала",
+    "обучение персонала",
+    "обучение и развитие"
+   ],
+   "kz": [
+    "көшбасшылық",
+    "лидерлік",
+    "тәлімгерлік"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "problem_solving",
+  "name": "problem solving",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "problem-solving",
+    "analytical thinking",
+    "critical thinking"
+   ],
+   "ru": [
+    "аналитическое мышление",
+    "критическое мышление",
+    "умение решать проблемы",
+    "стратегическое мышление",
+    "системное мышление",
+    "логическое мышление",
+    "аналитический склад ума",
+    "решение проблем",
+    "системный подход",
+    "умение принимать решения"
+   ],
+   "kz": [
+    "аналитикалық ойлау",
+    "сыни ойлау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "responsibility",
+  "name": "responsibility",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "attention to detail"
+   ],
+   "ru": [
+    "ответственность",
+    "внимательность",
+    "исполнительность",
+    "пунктуальность",
+    "точность и внимательность к деталям",
+    "ответственность и пунктуальность"
+   ],
+   "kz": [
+    "жауапкершілік",
+    "ұқыптылық"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "time_management",
+  "name": "time management",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "тайм-менеджмент",
+    "управление временем",
+    "расстановка приоритетов",
+    "умение расставлять приоритеты",
+    "умение планировать"
+   ],
+   "kz": [
+    "уақытты басқару"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "learning_agility",
+  "name": "fast learner",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "adaptability",
+    "self-motivated"
+   ],
+   "ru": [
+    "обучаемость",
+    "быстрая обучаемость",
+    "желание обучаться",
+    "адаптивность",
+    "желание учиться"
+   ],
+   "kz": [
+    "тез үйрену"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "stress_resistance",
+  "name": "stress resistance",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "стрессоустойчивость"
+   ],
+   "kz": [
+    "стресске төзімділік"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "lang_english",
+  "name": "english",
+  "type": "LANG",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "english language",
+    "ielts",
+    "toefl"
+   ],
+   "ru": [
+    "английский",
+    "английского",
+    "английский язык"
+   ],
+   "kz": [
+    "ағылшын",
+    "ағылшын тілі"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0",
+  "esco_label": "English"
+ },
+ {
+  "id": "lang_russian",
+  "name": "russian",
+  "type": "LANG",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "russian language"
+   ],
+   "ru": [
+    "русский",
+    "русского",
+    "русский язык"
+   ],
+   "kz": [
+    "орыс",
+    "орыс тілі"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/6891bbce-20bf-4afc-bd5e-75bdf54c0165",
+  "esco_label": "Russian"
+ },
+ {
+  "id": "lang_kazakh",
+  "name": "kazakh",
+  "type": "LANG",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "kazakh language"
+   ],
+   "ru": [
+    "казахский",
+    "казахского",
+    "казахский язык"
+   ],
+   "kz": [
+    "қазақ",
+    "қазақ тілі"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/f37dbb3c-dafc-4835-86d1-de9615626f9b",
+  "esco_label": "Kazakh"
+ },
+ {
+  "id": "technical_support",
+  "name": "technical support",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "it support",
+    "helpdesk",
+    "help desk",
+    "service desk",
+    "user support"
+   ],
+   "ru": [
+    "техническая поддержка",
+    "техническая поддержка пользователей",
+    "поддержка пользователей",
+    "консультирование пользователей",
+    "работа с обращениями",
+    "первая линия поддержки"
+   ],
+   "kz": [
+    "техникалық қолдау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pc_hardware",
+  "name": "pc repair",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "pc assembly",
+    "hardware maintenance"
+   ],
+   "ru": [
+    "настройка пк",
+    "ремонт пк",
+    "сборка пк",
+    "диагностика пк",
+    "обслуживание пк",
+    "ремонт компьютеров",
+    "офисная техника",
+    "работа с оргтехникой",
+    "обслуживание офисной техники",
+    "настройка принтеров",
+    "ремонт принтеров",
+    "ремонт оборудования",
+    "техническое обслуживание оборудования",
+    "техническое обслуживание"
+   ],
+   "kz": [
+    "компьютер жөндеу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "software_installation",
+  "name": "software installation",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "software configuration"
+   ],
+   "ru": [
+    "установка по",
+    "настройка по",
+    "установка драйверов",
+    "установка программного обеспечения",
+    "настройка программного обеспечения"
+   ],
+   "kz": [
+    "бағдарламалық қамтамасыз етуді орнату"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "network_administration",
+  "name": "network administration",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "networking",
+    "lan",
+    "computer networks"
+   ],
+   "ru": [
+    "администрирование сетевого оборудования",
+    "настройка сетевых подключений",
+    "локальные сети",
+    "сетевые технологии",
+    "настройка сетевого оборудования",
+    "настройка роутеров",
+    "администрирование сетей",
+    "сетевое администрирование",
+    "компьютерные сети",
+    "прокладка кабелей",
+    "монтаж лвс",
+    "лвс"
+   ],
+   "kz": [
+    "желілік әкімшілендіру",
+    "компьютерлік желілер"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "server_administration",
+  "name": "server administration",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "администрирование серверов",
+    "настройка серверов",
+    "администрирование ос",
+    "удаленное администрирование",
+    "настройка почтовых серверов",
+    "ит-инфраструктура",
+    "it-инфраструктура"
+   ],
+   "kz": [
+    "серверлерді әкімшілендіру"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "windows_administration",
+  "name": "windows server administration",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "windows",
+   "server_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "администрирование серверов windows",
+    "администрирование windows"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "linux_administration",
+  "name": "linux administration",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "linux",
+   "server_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "администрирование серверов linux",
+    "администрирование linux"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "database_administration",
+  "name": "database administration",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "databases"
+  ],
+  "aliases": {
+   "en": [
+    "dba"
+   ],
+   "ru": [
+    "администрирование баз данных",
+    "администрирование субд"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "databases",
+  "name": "databases",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "dbms",
+    "database management systems",
+    "types of databases"
+   ],
+   "ru": [
+    "базы данных",
+    "работа с базами данных",
+    "субд",
+    "системы управления базами данных",
+    "cистемы управления базами данных",
+    "основы баз данных"
+   ],
+   "kz": [
+    "дерекқорлар",
+    "деректер қоры"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/43ae58b9-5e56-4524-b45a-b422777a0576",
+  "esco_label": "database"
+ },
+ {
+  "id": "backup",
+  "name": "backup",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "backup and recovery"
+   ],
+   "ru": [
+    "резервное копирование"
+   ],
+   "kz": [
+    "сақтық көшірме"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "antivirus_protection",
+  "name": "antivirus protection",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "обеспечение антивирусной защиты",
+    "антивирусная защита сети",
+    "антивирусная защита"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "cctv_security_systems",
+  "name": "cctv",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "системы видеонаблюдения",
+    "видеонаблюдение",
+    "системы охранно-тревожной сигнализации",
+    "слаботочные системы",
+    "системы безопасности"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "requirements_documentation",
+  "name": "requirements specification",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "technical specification",
+    "use cases",
+    "use case",
+    "user stories"
+   ],
+   "ru": [
+    "разработка технических заданий",
+    "разработка тз",
+    "постановка задач разработчикам",
+    "разработка бизнес-требований",
+    "документирование бизнес-требований",
+    "разработка функциональных требований",
+    "спецификация требований",
+    "сбор требований",
+    "техническое задание"
+   ],
+   "kz": [
+    "техникалық тапсырма"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "system_analysis",
+  "name": "system analysis",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "systems analysis"
+   ],
+   "ru": [
+    "системный анализ"
+   ],
+   "kz": [
+    "жүйелік талдау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "business_process_modeling",
+  "name": "business process modeling",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "business process management",
+    "bpm",
+    "process modelling"
+   ],
+   "ru": [
+    "моделирование бизнес-процессов",
+    "моделирование бизнес процессов",
+    "описание бизнес-процессов",
+    "анализ бизнес-процессов",
+    "оптимизация бизнес-процессов",
+    "управление бизнес-процессами",
+    "управление бизнес процессами",
+    "автоматизация бизнес-процессов",
+    "автоматизация процессов"
+   ],
+   "kz": [
+    "бизнес-процестерді модельдеу"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/98301d4a-2cc3-439d-8d7f-0b6ac76302bb",
+  "esco_label": "business process modelling"
+ },
+ {
+  "id": "technical_documentation",
+  "name": "technical documentation",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "technical writing",
+    "use technical documents",
+    "use documentation that is technical",
+    "read and use technical documentation",
+    "understand and implement technical documentation"
+   ],
+   "ru": [
+    "техническая документация",
+    "разработка технической документации",
+    "разработка инструкций",
+    "разработка пользовательской документации",
+    "обращение с технической документацией",
+    "проектная документация",
+    "ведение проектной документации",
+    "разработка проектной документации"
+   ],
+   "kz": [
+    "техникалық құжаттама"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/cffc3e97-e942-4b13-a2f3-0bf4910c06d3",
+  "esco_label": "use technical documentation"
+ },
+ {
+  "id": "product_management",
+  "name": "product management",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "roadmap",
+    "custdev",
+    "customer development",
+    "customer journey mapping",
+    "product metrics",
+    "backlog management",
+    "cjm"
+   ],
+   "ru": [
+    "управление продуктом",
+    "продуктовые метрики",
+    "управление бэклогом",
+    "разработка нового продукта"
+   ],
+   "kz": [
+    "өнімді басқару"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ab_testing",
+  "name": "a/b testing",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "a/b tests",
+    "ab testing"
+   ],
+   "ru": [
+    "a/b тесты",
+    "a/b тестирование",
+    "а/б тестирование"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "load_testing",
+  "name": "load testing",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "performance testing"
+   ],
+   "ru": [
+    "нагрузочное тестирование"
+   ],
+   "kz": [
+    "жүктемелік тестілеу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "security_testing",
+  "name": "security testing",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "penetration testing",
+    "pentest"
+   ],
+   "ru": [
+    "тестирование безопасности",
+    "тестирование на проникновение",
+    "пентест"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "devops",
+  "name": "devops",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "devops-практики"
+   ],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+  "esco_label": "DevOps"
+ },
+ {
+  "id": "big_data",
+  "name": "big data",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "большие данные"
+   ],
+   "kz": [
+    "үлкен деректер"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "refactoring",
+  "name": "refactoring",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "code optimization",
+    "code review",
+    "code reviews"
+   ],
+   "ru": [
+    "рефакторинг кода",
+    "рефакторинг",
+    "оптимизация кода",
+    "код-ревью",
+    "ревью кода"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "llm",
+  "name": "large language models",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "nlp",
+   "ai"
+  ],
+  "aliases": {
+   "en": [
+    "llm",
+    "llms",
+    "generative ai",
+    "genai",
+    "llm api",
+    "llm apis",
+    "llm-based"
+   ],
+   "ru": [
+    "большие языковые модели",
+    "языковые модели",
+    "генеративный ии"
+   ],
+   "kz": [
+    "үлкен тілдік модельдер"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "rag",
+  "name": "retrieval-augmented generation",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "llm",
+   "vector_databases"
+  ],
+  "aliases": {
+   "en": [
+    "rag",
+    "retrieval augmented generation"
+   ],
+   "ru": [
+    "генерация с дополненной выборкой"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "embeddings",
+  "name": "embeddings",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "text embeddings",
+    "vector embeddings"
+   ],
+   "ru": [
+    "эмбеддинги",
+    "векторные представления"
+   ],
+   "kz": [
+    "эмбеддингтер"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "vector_databases",
+  "name": "vector databases",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "vector database",
+    "vector search",
+    "semantic search"
+   ],
+   "ru": [
+    "векторные базы данных",
+    "векторный поиск",
+    "семантический поиск"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "prompt_engineering",
+  "name": "prompt engineering",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "prompting",
+    "few-shot prompting"
+   ],
+   "ru": [
+    "промпт-инжиниринг",
+    "промпт инжиниринг",
+    "составление промптов"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "fine_tuning",
+  "name": "fine-tuning",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "fine tuning",
+    "finetuning",
+    "llm fine-tuning"
+   ],
+   "ru": [
+    "дообучение моделей",
+    "дообучение",
+    "файнтюнинг"
+   ],
+   "kz": [
+    "модельді дообучение"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ai_agents",
+  "name": "ai agents",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "llm",
+   "ai"
+  ],
+  "aliases": {
+   "en": [
+    "llm agents",
+    "multi-agent systems",
+    "agentic ai",
+    "multi-agent",
+    "multi-agent system",
+    "multiagent"
+   ],
+   "ru": [
+    "ии-агенты",
+    "ai-агенты",
+    "мультиагентные системы"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "knowledge_graphs",
+  "name": "knowledge graphs",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "knowledge graph"
+   ],
+   "ru": [
+    "графы знаний",
+    "граф знаний"
+   ],
+   "kz": [
+    "білім графы"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "reinforcement_learning",
+  "name": "reinforcement learning",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "machine_learning",
+   "ai"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "обучение с подкреплением"
+   ],
+   "kz": [
+    "күшейтілген оқыту"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "orm",
+  "name": "orm",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "object-relational mapping"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "reranking",
+  "name": "reranking",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "re-ranking",
+    "reranker",
+    "rerankers",
+    "cross-encoder",
+    "cross-encoders"
+   ],
+   "ru": [
+    "реранкинг",
+    "переранжирование"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "information_extraction",
+  "name": "information extraction",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "named entity recognition",
+    "ner",
+    "entity extraction",
+    "relation extraction",
+    "knowledge extraction"
+   ],
+   "ru": [
+    "извлечение сущностей",
+    "распознавание именованных сущностей",
+    "извлечение информации"
+   ],
+   "kz": [
+    "атаулы нысандарды тану"
+   ]
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/696e3b5b-8b61-45af-ae4c-3ab700f197ec",
+  "esco_label": "information extraction"
+ },
+ {
+  "id": "anomaly_detection",
+  "name": "anomaly detection",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "outlier detection"
+   ],
+   "ru": [
+    "поиск аномалий",
+    "обнаружение аномалий"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "gradient_boosting",
+  "name": "gradient boosting",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "gbm",
+    "boosting"
+   ],
+   "ru": [
+    "градиентный бустинг",
+    "бустинг"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "mlops",
+  "name": "mlops",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "model deployment",
+    "ml deployment"
+   ],
+   "ru": [
+    "развертывание моделей"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pc_literacy",
+  "name": "pc user",
+  "type": "BASIC",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "computer literacy"
+   ],
+   "ru": [
+    "пользователь пк",
+    "уверенный пользователь пк",
+    "продвинутый пользователь пк",
+    "опытный пользователь пк",
+    "работа с компьютером",
+    "знание пк",
+    "навыки работы с пк",
+    "высокая скорость печати"
+   ],
+   "kz": [
+    "компьютерлік сауаттылық"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "business_communication",
+  "name": "business communication",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "business correspondence"
+   ],
+   "ru": [
+    "деловая коммуникация",
+    "деловое общение",
+    "деловая переписка",
+    "грамотная речь",
+    "грамотность",
+    "грамотная письменная речь",
+    "грамотная устная речь",
+    "грамотная устная и письменная речь",
+    "телефонные переговоры",
+    "деловая этика",
+    "ведение переписки"
+   ],
+   "kz": [
+    "іскерлік қарым-қатынас"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "negotiation",
+  "name": "negotiation",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "negotiation skills"
+   ],
+   "ru": [
+    "ведение переговоров",
+    "навыки переговоров",
+    "переговоры"
+   ],
+   "kz": [
+    "келіссөздер жүргізу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "organizational_skills",
+  "name": "organizational skills",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "организаторские навыки",
+    "умение организовать работу"
+   ],
+   "kz": [
+    "ұйымдастырушылық қабілет"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "information_processing",
+  "name": "working with large amounts of information",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "работа с большим объемом информации",
+    "сбор и анализ информации",
+    "поиск информации в интернет"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "presentation_skills",
+  "name": "presentation skills",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "public speaking"
+   ],
+   "ru": [
+    "проведение презентаций",
+    "подготовка презентаций",
+    "навыки презентации",
+    "публичные выступления"
+   ],
+   "kz": [
+    "презентация жасау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "multitasking",
+  "name": "multitasking",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "многозадачность",
+    "работа в условиях многозадачности",
+    "умение работать в условиях многозадачности"
+   ],
+   "kz": [
+    "көп тапсырманы орындау"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "result_orientation",
+  "name": "result orientation",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "goal-oriented"
+   ],
+   "ru": [
+    "ориентация на результат",
+    "целеустремленность",
+    "нацеленность на результат"
+   ],
+   "kz": [
+    "нәтижеге бағытталу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "customer_focus",
+  "name": "customer focus",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "customer orientation"
+   ],
+   "ru": [
+    "клиентоориентированность"
+   ],
+   "kz": [
+    "клиентке бағытталу"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "creativity",
+  "name": "creativity",
+  "type": "SOFT",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "креативность",
+    "креативное мышление"
+   ],
+   "kz": [
+    "шығармашылық"
+   ]
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "osi",
+  "name": "OSI",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [
+    "osi model"
+   ],
+   "ru": [
+    "модель osi"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "nat",
+  "name": "NAT",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "bgp",
+  "name": "BGP",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ospf",
+  "name": "OSPF",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "stp",
+  "name": "STP",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "eigrp",
+  "name": "EIGRP",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "snmp",
+  "name": "SNMP",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ntp",
+  "name": "NTP",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "wan",
+  "name": "WAN",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "wi_fi",
+  "name": "Wi-Fi",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration"
+  ],
+  "aliases": {
+   "en": [
+    "wifi",
+    "wlan"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "fortigate",
+  "name": "FortiGate",
+  "type": "TECH",
+  "family": "networking",
+  "implies": [
+   "network_administration",
+   "information_security"
+  ],
+  "aliases": {
+   "en": [
+    "fortinet"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ldap",
+  "name": "LDAP",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "lightweight directory access protocol",
+    "ldap 2",
+    "ldap 3"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": "http://data.europa.eu/esco/skill/a57a54b6-2f2e-43e4-9621-b52f4a63cb08",
+  "esco_label": "LDAP"
+ },
+ {
+  "id": "ssh",
+  "name": "SSH",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "linux"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ftp",
+  "name": "FTP",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "sftp"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "rdp",
+  "name": "RDP",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "windows"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "sip",
+  "name": "SIP",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "voip"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "wsus",
+  "name": "WSUS",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "windows_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "gpo",
+  "name": "GPO",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "windows_administration",
+   "active_directory"
+  ],
+  "aliases": {
+   "en": [
+    "group policy"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "iis",
+  "name": "IIS",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "windows_administration"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "powershell",
+  "name": "PowerShell",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "windows"
+  ],
+  "aliases": {
+   "en": [
+    "powershell scripting"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "kvm",
+  "name": "KVM",
+  "type": "TECH",
+  "family": "virtualization",
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "siem",
+  "name": "SIEM",
+  "type": "TECH",
+  "family": "security_tools",
+  "implies": [
+   "information_security"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "dlp",
+  "name": "DLP",
+  "type": "TECH",
+  "family": "security_tools",
+  "implies": [
+   "information_security"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "ips",
+  "name": "IPS",
+  "type": "TECH",
+  "family": "security_tools",
+  "implies": [
+   "information_security"
+  ],
+  "aliases": {
+   "en": [
+    "ids/ips",
+    "ids"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "itil",
+  "name": "ITIL",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "itsm"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "itsm",
+  "name": "ITSM",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pmp",
+  "name": "PMP",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "project_management"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "jpa",
+  "name": "JPA",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "java",
+   "orm"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "soapui",
+  "name": "SoapUI",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "soap",
+   "software_testing"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "amazon_s3",
+  "name": "Amazon S3",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "aws"
+  ],
+  "aliases": {
+   "en": [
+    "s3"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "mvvm",
+  "name": "MVVM",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "dax",
+  "name": "DAX",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "power_bi"
+  ],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "coreldraw",
+  "name": "CorelDRAW",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "corel draw",
+    "corel"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "wms",
+  "name": "WMS",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "warehouse management system"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "bi",
+  "name": "BI",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "business intelligence"
+   ],
+   "ru": [
+    "бизнес-аналитика"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "dwh",
+  "name": "DWH",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "databases"
+  ],
+  "aliases": {
+   "en": [
+    "data warehouse"
+   ],
+   "ru": [
+    "хранилище данных"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "cms",
+  "name": "CMS",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "web_development"
+  ],
+  "aliases": {
+   "en": [
+    "content management system"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "seo",
+  "name": "SEO",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "smm",
+  "name": "SMM",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "rpa",
+  "name": "RPA",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "robotic process automation"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "sdlc",
+  "name": "SDLC",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "software development lifecycle"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "system_integration",
+  "name": "Системная интеграция",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "system integration"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "website_administration",
+  "name": "Администрирование сайтов",
+  "type": "SKILL",
+  "family": null,
+  "implies": [
+   "web_development"
+  ],
+  "aliases": {
+   "en": [
+    "website administration"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "edms",
+  "name": "Электронный документооборот",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "edms"
+   ],
+   "ru": [
+    "эдо"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "risk_management",
+  "name": "Управление рисками",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "risk management"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "customer_support",
+  "name": "Customer Support",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [
+    "поддержка клиентов",
+    "клиентская поддержка"
+   ],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "java_ee",
+  "name": "Java EE",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "java"
+  ],
+  "aliases": {
+   "en": [
+    "jee",
+    "j2ee",
+    "jakarta ee"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "bdd",
+  "name": "BDD",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "software_testing"
+  ],
+  "aliases": {
+   "en": [
+    "behavior-driven development"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "travis_ci",
+  "name": "Travis CI",
+  "type": "TECH",
+  "family": "ci_tools",
+  "implies": [
+   "ci_cd"
+  ],
+  "aliases": {
+   "en": [
+    "travis"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "f",
+  "name": "F#",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "dotnet"
+  ],
+  "aliases": {
+   "en": [
+    "fsharp"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pair_programming",
+  "name": "pair programming",
+  "type": "SKILL",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "delphi",
+  "name": "Delphi",
+  "type": "TECH",
+  "family": null,
+  "implies": [],
+  "aliases": {
+   "en": [
+    "object pascal"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ },
+ {
+  "id": "pl_sql",
+  "name": "PL/SQL",
+  "type": "TECH",
+  "family": null,
+  "implies": [
+   "sql",
+   "oracle"
+  ],
+  "aliases": {
+   "en": [
+    "plsql",
+    "pl sql"
+   ],
+   "ru": [],
+   "kz": []
+  },
+  "esco_uri": null,
+  "esco_label": null
+ }
+]

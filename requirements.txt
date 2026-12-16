@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+streamlit>=1.40
+pandas
+pyarrow
+numpy
+rapidfuzz
+pdfplumber
+python-docx
+sentence-transformers
