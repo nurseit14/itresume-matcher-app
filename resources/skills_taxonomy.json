@@ -8012,8 +8012,7 @@
   ],
   "aliases": {
    "en": [
-    "business process management",
-    "workflow"
+    "business process management"
    ],
    "ru": [
     "управление процессами",
@@ -16332,14 +16331,15 @@
   "esco_label": null
  },
  {
-  "id": "linear",
-  "name": "Linear",
+  "id": "linear_app",
+  "name": "Linear (трекер задач)",
   "type": "TECH",
   "family": "trackers",
   "implies": [],
   "aliases": {
    "en": [
-    "linear app"
+    "linear app",
+    "linear.app"
    ],
    "ru": [],
    "kz": []

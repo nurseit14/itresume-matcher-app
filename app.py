@@ -23,21 +23,40 @@ ROOT = Path(__file__).resolve().parent
 HOSTED = bool(os.environ.get("SPACE_ID")) or Path("/mount/src").exists() or bool(os.environ.get("ITR_HOSTED"))
 # SPACE_ID: Hugging Face; /mount/src: Streamlit Community Cloud; ITR_HOSTED=1: публичная ссылка через туннель
 SBERT = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-APP_VERSION = "2026-12-18 · справочник v988"   # меняйте при каждом обновлении, чтобы видеть его на сайте
+APP_VERSION = "2026-12-18b · справочник v988"   # меняйте при каждом обновлении, чтобы видеть его на сайте
 
 st.set_page_config(page_title="IT Resume Matcher KZ", page_icon="🧭", layout="wide")
 
 
 # ------------------------------------------------------------------ cached resources
 
+def _data_stamp() -> str:
+    """Changes whenever the code version or the taxonomy / index files change: part of every cache key,
+    so an update pushed to Streamlit Cloud is used at once instead of objects cached by the old version."""
+    parts = [APP_VERSION]
+    for f in [ROOT / "resources" / "skills_taxonomy.json", ROOT / "resources" / "context_only_aliases.txt",
+              *sorted((ROOT / "data" / "hh").glob("*.pkl.gz"))]:
+        if f.exists():
+            st_ = f.stat()
+            parts.append(f"{f.name}:{st_.st_size}:{int(st_.st_mtime)}")
+    return "|".join(parts)
+
+
 @st.cache_resource(show_spinner="Загружаю индекс вакансий…")
-def load_index(path: str):
+def load_index(path: str, stamp: str = ""):   # stamp is part of the cache key
     from src.vacancy_index import load
     return load(path)
 
 
 @st.cache_resource(show_spinner=False)
-def load_tools():
+def load_tools(stamp: str):
+    # drop module-level caches of an older taxonomy (lru_cache in normalize / vacancy)
+    from src import normalize as _nm, vacancy as _vc
+    for fn in (_nm.load_taxonomy, _vc._alias_regex):
+        try:
+            fn.cache_clear()
+        except AttributeError:
+            pass
     idf_path = RES / "skill_idf_hh.json"
     matcher = Matcher(idf=load_idf(idf_path) if idf_path.exists() else None)
     return Normalizer(), matcher
@@ -136,7 +155,7 @@ if go_all or go_one:
         st.error("Загрузите файл или вставьте текст резюме.")
         st.stop()
     rid = Path(upload.name).stem if upload else "резюме"
-    normalizer, matcher = load_tools()
+    normalizer, matcher = load_tools(_data_stamp())
     embed = load_embedder() if semantic else None
 
     if go_one:
@@ -151,7 +170,7 @@ if go_all or go_one:
         n_vac = 1
         target = tab_one
     else:
-        index = load_index(str(ROOT / index_path))
+        index = load_index(str(ROOT / index_path), _data_stamp())
         meta = {it["vacancy_id"]: it["meta"] for it in index["items"]}
         stats = {}
         with st.spinner("Сопоставляю с вакансиями…"):
