@@ -41,10 +41,19 @@ def clean(s: str) -> str:
     return s
 
 
+HOMOGLYPHS = str.maketrans("асеорхкміт", "aceopxkmit")
+CEFR_RE = re.compile(r"\s*-\s*(?:a1|a2|b1|b2|c1|c2)\b.*$")      # hh.kz: "Английский — B1 — Средний"
+
+
 def variants(s: str) -> list[str]:
     """Cleaned forms tried after the exact lookup."""
     out = []
     base = clean(s)
+    base = CEFR_RE.sub("", base).strip() or base
+    out.append(base)
+    # Cyrillic look-alike letters in a Latin tag: "С#" typed with Cyrillic С
+    if re.search(r"[a-z#+]", base) or len(base) <= 3:
+        out.append(base.translate(HOMOGLYPHS))
     v = VERSION_RE.sub("", base).strip()
     out.append(v)
     if JS_SUFFIX_RE.search(v) and len(v) > 4 and v not in ("node.js", "next.js"):
@@ -57,8 +66,8 @@ def variants(s: str) -> list[str]:
     # hh.kz-style tags: "Atlassian Jira", "Apache Kafka", "CMS Wordpress", "Django Framework",
     # "MS PowerPoint", "Английский язык", "Знание MS Office"
     w = re.sub(r"^(?:знание|опыт работы с|опыт работы в|работа с|работа в|основы|atlassian|apache|cms|"
-               r"microsoft|ms|google|adobe|oracle)\s+", "", v)
-    w = re.sub(r"\s+(?:framework|server|язык|тілі|программа|программы|система|системы)$", "", w)
+               r"microsoft|ms|mc|google|adobe|oracle|ос|os|orm|crm|cisco|autodesk)\s+", "", v)
+    w = re.sub(r"\s+(?:framework|server|язык|тілі|программа|программы|система|системы|os|ос|orm|cms|ide)$", "", w)
     out.append(w)
     out.append(VERSION_RE.sub("", w).strip())
     out.append(re.sub(r"[\s\-_]", "", v))
@@ -148,6 +157,13 @@ class Normalizer:
         f = self._fuzzy(c)
         if f:
             return self._res(f[0], "fuzzy", f[1], surface)
+        # composite tags "C/C++", "HTML/CSS", "Git, GitHub": the first known part
+        parts = [x for x in re.split(r"\s*[/,]\s*", c) if x]
+        if len(parts) > 1:
+            for part in parts:
+                r = self.normalize(part, label)
+                if not r["id"].startswith("x:"):
+                    return {**r, "method": "part", "surface": surface}
         if self.use_embeddings and label in (None, "SKILL", "SOFT") and len(c.split()) >= 2:
             em = self._embedding(c)
             if em:

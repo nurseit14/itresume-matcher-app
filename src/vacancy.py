@@ -21,6 +21,7 @@ all-required, which is what such short postings usually mean.
 from __future__ import annotations
 
 import re
+from pathlib import Path
 from functools import lru_cache
 
 from .normalize import Normalizer, clean, load_taxonomy
@@ -34,6 +35,10 @@ from .terms import AMBIGUOUS
 EXTRACTION_AMBIGUOUS = AMBIGUOUS - {"linux", "scrum", "kanban", "agile", "git", "oop", "keras", "jest", "trello",
                                     "looker", "redux", "vite", "sap", "helm", "elixir", "flask", "oracle"}
 TAXONOMY_AMBIGUOUS = {"word", "access", "outlook", "teams", "office", "project", "windows", "data"}
+# generic words added from hh.kz tags ("Аналитика", "Планирование", "Обучение"): src.taxonomy_hh_tags
+_CTX = Path(__file__).resolve().parent.parent / "resources" / "context_only_aliases.txt"
+CONTEXT_ONLY = ({ln.strip() for ln in _CTX.read_text(encoding="utf-8").splitlines() if ln.strip()}
+                if _CTX.exists() else set())
 
 # Unknown technical terms: Latin ALLCAPS acronyms ("SCADA", "OPC UA") or CamelCase names
 # ("ClickUp") that the taxonomy does not know. Used so that a requirement outside the taxonomy
@@ -111,6 +116,35 @@ def _stemmable(k: str) -> bool:
     return bool(re.fullmatch(r"[а-яәғқңөұүһі]{6,}", last))
 
 
+# Dictionary-form endings cut from the last word of an alias, and the endings allowed after the stem.
+# Cutting a fixed two letters matched "тенде" + "нции" ("Тендеры" in "тенденции"); now only a real
+# ending is cut ("тендер|ы") and only a real Russian / Kazakh ending may follow ("тендер|ов").
+_CUT = ("ых", "их", "ые", "ие", "ая", "яя", "ое", "ее", "ой", "ий", "ый", "ия", "ья", "ье", "ов", "ев", "ей",
+        "ом", "ем", "ы", "а", "я", "о", "е", "и", "у", "ю", "ь", "й")
+_INFLECT = ("иями", "ями", "ами", "ыми", "ими", "ого", "его", "ому", "ему", "ием", "иям", "иях", "ией", "ость",
+            "ой", "ей", "ом", "ем", "ам", "ям", "ах", "ях", "ов", "ев", "ых", "их", "ым", "им", "ую", "юю", "ая",
+            "яя", "ое", "ее", "ые", "ие", "ия", "ии", "ию", "ья", "ье", "ьи", "ью", "ью",
+            "ы", "а", "я", "о", "е", "и", "у", "ю", "ь", "й",
+            # Kazakh case endings: "бағдарламалауды", "тестілеумен"
+            "ның", "нің", "дың", "дің", "тың", "тің", "мен", "бен", "пен", "ды", "ді", "ты", "ті", "да", "де",
+            "та", "те", "ға", "ге", "қа", "ке", "ны", "ні")
+# adjectives made from the noun: "микросервис|ной архитектуры", "тендер|ной документации"
+_DERIV = ("ный", "ная", "ное", "ной", "ных", "ные", "ным", "ными", "ному", "ского", "ский", "ская", "ские", "ских",
+          "ском", "ской")
+_INFLECT = tuple(dict.fromkeys(_INFLECT + _CUT + _DERIV))
+_INFLECT_SET = set(_INFLECT) | {""}
+
+
+def _stem(k: str) -> str:
+    """Alias without the dictionary ending of its last word: "тендеры" -> "тендер",
+    "базы данных" -> "базы данн", "планирование" -> "планирован"."""
+    last = k.split()[-1]
+    for e in _CUT:
+        if last.endswith(e) and len(last) - len(e) >= 4:
+            return k[:-len(e)]
+    return k
+
+
 @lru_cache(maxsize=4)
 def _alias_regex(tax_key: int = 0):
     tax = load_taxonomy()
@@ -122,7 +156,8 @@ def _alias_regex(tax_key: int = 0):
                 continue
             alias_to_id.setdefault(k, e["id"])
             # short plain words (c, r, go) are ambiguous; "c#", "f#", "1с" are not
-            if k in EXTRACTION_AMBIGUOUS or k in TAXONOMY_AMBIGUOUS or (len(k) <= 2 and k.isalpha()):
+            if (k in EXTRACTION_AMBIGUOUS or k in TAXONOMY_AMBIGUOUS or k in CONTEXT_ONLY
+                    or (len(k) <= 2 and k.isalpha())):
                 ambiguous.add(k)
     # All aliases go into ONE prefix tree, turned into a regex: shared beginnings ("1с: ...",
     # "microsoft ...") are tried once instead of ~3000 separate alternatives at every position
@@ -131,7 +166,8 @@ def _alias_regex(tax_key: int = 0):
     #     also as "amazon-web-services"
     #   * Cyrillic words inflect ("микросервисы" -> "микросервисов"): a stemmable alias (its LAST word is
     #     long enough to lose two letters) matches its stem plus a short ending
-    END_FULL, END_STEM = r"(?![\w+#]|\.\w)", r"[а-яәғқңөұүһі]{0,4}(?![\w+#])"
+    END_FULL = r"(?![\w+#]|\.\w)"
+    END_STEM = r"(?:" + "|".join(sorted(set(_INFLECT), key=len, reverse=True)) + r")?(?![\w+#])"
 
     def units(k):
         out, i = [], 0
@@ -148,7 +184,7 @@ def _alias_regex(tax_key: int = 0):
 
     trie = {}
     for k in alias_to_id:
-        for word, end in ((k[:-2], END_STEM),) if _stemmable(k) else ((k, END_FULL),):
+        for word, end in ((_stem(k), END_STEM),) if _stemmable(k) else ((k, END_FULL),):
             node = trie
             for u in units(word):
                 node = node.setdefault(u, {})
@@ -167,11 +203,24 @@ def _dehyphen(k):
     return re.sub(r"(?<=\w)-(?=\w)", " ", k)
 
 
-def _stem_lookup(k, alias_to_id):
+def _stem_lookup(k, alias_to_id, with_alias=False):
     for a, sid in alias_to_id.items():
-        if _stemmable(a) and k.startswith(a[:-2]):
-            return sid
-    return None
+        if _stemmable(a):
+            st = _stem(a)
+            if k.startswith(st) and k[len(st):] in _INFLECT_SET:
+                return (sid, a) if with_alias else sid
+    return (None, None) if with_alias else None
+
+
+def _resolve(k, alias_to_id):
+    """surface key -> (skill id, the alias it matched): exact, without hyphens, or a Cyrillic stem
+    ("аналитики" -> "аналитика"), so ambiguity is judged on the alias and not on the inflected form."""
+    if k in alias_to_id:
+        return alias_to_id[k], k
+    d = _dehyphen(k)
+    if d in alias_to_id:
+        return alias_to_id[d], d
+    return _stem_lookup(k, alias_to_id, with_alias=True)
 
 
 def find_skills(text: str) -> list[dict]:
@@ -181,13 +230,14 @@ def find_skills(text: str) -> list[dict]:
     rx, alias_to_id, ambiguous = _alias_regex()
     out, offset = [], 0
     for line in (text or "").split("\n"):
-        hits = [(m.start(), m.end(), m.group(0)) for m in rx.finditer(line)]
-        strong = [h for h in hits if clean(h[2]) not in ambiguous]
-        for s, e, surf in hits:
-            k = clean(surf)
-            if k in ambiguous and len(strong) < 2:
+        hits = []
+        for m in rx.finditer(line):
+            sid, alias = _resolve(clean(m.group(0)), alias_to_id)
+            hits.append((m.start(), m.end(), m.group(0), sid, alias))
+        strong = [h for h in hits if h[3] and h[4] not in ambiguous]
+        for s, e, surf, sid, alias in hits:
+            if alias in ambiguous and len(strong) < 2:
                 continue
-            sid = alias_to_id.get(k) or alias_to_id.get(_dehyphen(k)) or _stem_lookup(k, alias_to_id)
             if sid:
                 out.append({"id": sid, "start": offset + s, "end": offset + e, "surface": surf})
         offset += len(line) + 1
