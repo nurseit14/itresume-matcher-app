@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent
 HOSTED = bool(os.environ.get("SPACE_ID")) or Path("/mount/src").exists() or bool(os.environ.get("ITR_HOSTED"))
 # SPACE_ID: Hugging Face; /mount/src: Streamlit Community Cloud; ITR_HOSTED=1: публичная ссылка через туннель
 SBERT = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+APP_VERSION = "2026-12-18 · справочник v988"   # меняйте при каждом обновлении, чтобы видеть его на сайте
 
 st.set_page_config(page_title="IT Resume Matcher KZ", page_icon="🧭", layout="wide")
 
@@ -75,6 +76,12 @@ def show_report(resume_id, recs, n_vac, meta):
 # ------------------------------------------------------------------ sidebar
 
 st.sidebar.title("Настройки")
+try:
+    from src.normalize import load_taxonomy
+    _n_skills = len(load_taxonomy())
+except Exception:          # noqa: BLE001
+    _n_skills = "?"
+st.sidebar.caption(f"Версия: {APP_VERSION} · навыков в справочнике: {_n_skills}")
 indexes = sorted(str(p.relative_to(ROOT)) for p in (ROOT / "data" / "hh").glob("*.pkl.gz"))
 default = next((i for i, p in enumerate(indexes) if "sem" in p), 0)
 index_path = st.sidebar.selectbox("Индекс вакансий", indexes, index=default if indexes else None,
